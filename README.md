@@ -1,5 +1,3 @@
-# Universal-Texture-Replacer-BepInEx6
-Runtime 2D &amp; UI texture replacement plugin for Unity 6 / IL2CPP games (BepInEx 6)
 # Universal Texture Replacer (BepInEx 6 IL2CPP)
 
 A lightweight runtime texture replacement plugin for **Unity 6 / Unity 2022+ (IL2CPP)** games. Swap 2D character sprites, backgrounds, and UI overlays on the fly without repacking game archives (`.bundle` / `.assets`) or triggering Addressables integrity checks (`CRC32` and `Hash128`).
