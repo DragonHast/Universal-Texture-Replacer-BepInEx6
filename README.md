@@ -34,7 +34,7 @@ A lightweight runtime texture replacement plugin for **Unity 6 / Unity 2022+ (IL
 
 1. **Find the Texture Name In-Game:**
    * Launch the game, enter the target scene, and press **`F6`**.
-   * Open the generated `<GameRoot>\Mods\scene_dump.txt` file to find the exact texture name and its dimensions (e.g., `Blake BelladonnaHeadFront` at `2048x2048`).
+   * Open the generated `<GameRoot>\Mods\scene_dump.txt` file to find the exact texture name and its dimensions (e.g., `CharacterHeadFront` at `2048x2048`).
 2. **Extract the Original Asset:**
    * Open **[UABEANext](https://github.com)** (or **AssetStudio**).
    * Click **File → Open** and load the game archives from `*_Data\StreamingAssets\aa\StandaloneWindows64\` (`.bundle` files) or `*_Data\` (`sharedassets*.assets` / `resources.assets`). *(Tip: You can select multiple `.bundle` files at once).*
